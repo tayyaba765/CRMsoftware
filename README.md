@@ -11,18 +11,18 @@ Task Description: The dashboard which shows customers in different accounts by s
 
 ### 2: Added roles and permissions using Spatie Roles and Permissions
 Task Description: Created different user roles such as Super Admin, CRM Admin, Sales, Marketing, Finance and Operations. Each role can have different access.
-<img width="1209" height="598" alt="crm-p1" src="https://github.com/user-attachments/assets/239ddefc-26fe-4814-9332-f3082ff66e2a" />
 ### 3: One user to have multiple roles 
 Task Description: A user can be sales manager and marketing manager and an Analyst.An administrator can create employees/users and assign them the required roles.
+<img width="498" height="603" alt="user-has-many-roles" src="https://github.com/user-attachments/assets/fbf5f715-b9ad-4b6d-8937-449d2605b689" />
+<img width="745" height="650" alt="roles-has-permissions" src="https://github.com/user-attachments/assets/a0f32fde-3eed-42b0-9d26-3d879b0ef103" />
 
 
 ### 4: Making permissions grouped under module names
 Task Description: Permissions can be grouped into modules such as CRM, Users, Reports and Settings, making permission management easier.
 ### 5: CRM Theme Dark and Light
 Task Description: The system is used to manage customers, organizations, leads, employees and their information in one place. CRM Theme light and dark ought to use different fonts and color schemes in each of panels with a single template file for dark or light 
-<img width="745" height="650" alt="roles-has-permissions" src="https://github.com/user-attachments/assets/e0d2b746-8e9a-4716-90ad-bcf710e295e1" /><img width="498" height="603" alt="user-has-many-roles" src="https://github.com/user-attachments/assets/394ce637-b8f4-405d-ae34-e189fded54e9" />
+<img width="1553" height="755" alt="dashboard-dark" src="https://github.com/user-attachments/assets/8f79143a-fd0d-4f49-9aa4-99c20889a2d1" />
 
-<img width="1573" height="751" alt="pdf-file-scraper" src="https://github.com/user-attachments/assets/4b4b6ba3-20bc-4e0a-bd1b-1447a5ed7b30" />
 
 
 ### 6: Profiles,Organization,Leads
