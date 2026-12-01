@@ -1,63 +1,64 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## About CRM Software Application
+- **CRM**
+-  CRM has relationship management for customers and retaining data.
+-  CRM does web scraping and also does pdf scraping.
+-  Web scraping means the html or js part of the web page is parsed.
+### 1: CRM Dashboard
+Task Description: The dashboard which shows customers in different accounts by status, profiles by income, acquisition sources,and employee area Workload by assigned staff.
+<img width="1539" height="686" alt="dashboard1" src="https://github.com/user-attachments/assets/33724d8f-6b2f-4569-95d5-1b6fb9795cf0" />
+<img width="1570" height="765" alt="dashboard2" src="https://github.com/user-attachments/assets/7876db6e-7182-48fb-94b8-11d0ab5406d8" />
+<img width="1556" height="769" alt="dashboard3" src="https://github.com/user-attachments/assets/901c8653-e4ea-44fd-b2b5-044be659e88f" />
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+### 2: Added roles and permissions using Spatie Roles and Permissions
+Task Description: Created different user roles such as Super Admin, CRM Admin, Sales, Marketing, Finance and Operations. Each role can have different access.
+<img width="1209" height="598" alt="crm-p1" src="https://github.com/user-attachments/assets/239ddefc-26fe-4814-9332-f3082ff66e2a" />
+### 3: One user to have multiple roles 
+Task Description: A user can be sales manager and marketing manager and an Analyst.An administrator can create employees/users and assign them the required roles.
 
-## About Laravel
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 4: Making permissions grouped under module names
+Task Description: Permissions can be grouped into modules such as CRM, Users, Reports and Settings, making permission management easier.
+### 5: CRM Theme Dark and Light
+Task Description: The system is used to manage customers, organizations, leads, employees and their information in one place. CRM Theme light and dark ought to use different fonts and color schemes in each of panels with a single template file for dark or light 
+<img width="745" height="650" alt="roles-has-permissions" src="https://github.com/user-attachments/assets/e0d2b746-8e9a-4716-90ad-bcf710e295e1" /><img width="498" height="603" alt="user-has-many-roles" src="https://github.com/user-attachments/assets/394ce637-b8f4-405d-ae34-e189fded54e9" />
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<img width="1573" height="751" alt="pdf-file-scraper" src="https://github.com/user-attachments/assets/4b4b6ba3-20bc-4e0a-bd1b-1447a5ed7b30" />
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Learning Laravel
+### 6: Profiles,Organization,Leads
+Task Description: A profile can contain customer information such as name, phone, email, address, source and assigned employee.A company can have information such as company name, website, phone, revenue, ownership and  focal person.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+<img width="699" height="698" alt="profiles2" src="https://github.com/user-attachments/assets/b60cc57e-cecd-4006-9da5-51bcc2d04b19" />
+<img width="1564" height="773" alt="profiles1" src="https://github.com/user-attachments/assets/6b1dd59f-10ec-451a-998f-d145eb8a52d5" />
+<img width="1019" height="714" alt="edit-profile" src="https://github.com/user-attachments/assets/8c617a17-7066-476b-9edc-127c3b31ce04" />
+<img width="1568" height="771" alt="organization1" src="https://github.com/user-attachments/assets/b111f72d-9910-49bc-9409-15fd6af18ebb" />
+<img width="684" height="633" alt="edit-org1" src="https://github.com/user-attachments/assets/bc2d4fcf-32bb-43f3-a5ba-b225a098c984" />
+<img width="1003" height="689" alt="edit-org" src="https://github.com/user-attachments/assets/4388c859-4cf2-4b6c-bf94-802fe4422a45" />
+<img width="1003" height="689" alt="edit-org" src="https://github.com/user-attachments/assets/6f1ec520-ae09-4a08-86f0-e382700fd8f9" />
+<img width="1553" height="755" alt="dashboard-dark" src="https://github.com/user-attachments/assets/0c61556b-93b4-4b1f-be7f-b69aba0571e7" />
+ 
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
 
-## Agentic Development
+### 7: Using api for testing different forms of data
+Task Description: Website pages use web.php, while API requests such as getting users or customers can use api.php.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 8: Access Control Using Gates, Policies
+Task Description: Implementing model with some gates constraints in backend and frontend constraint with blade directives
 
-```bash
-composer require laravel/boost --dev
+### 9: Static & Dynamic Web Data Parsing
+Task Description: Worked on Static parsing Guzzle HTTP client download website html, DomDocument to read and parse html and DomX Path to search html elements and regex to search for a pattern to get email and numbers and name
 
-php artisan boost:install
-```
+### 10: Pdf Scraping of Data
+Task Description: Guzzle HTTP client that downloads PDF from the internet. Using Smalot PDF Parser to extract text
+<img width="1573" height="751" alt="pdf-file-scraper" src="https://github.com/user-attachments/assets/bcc22d2e-85cb-4ca7-8f4c-1dd509df3987" />
+<img width="1196" height="760" alt="pdf-file-scraper2" src="https://github.com/user-attachments/assets/d996185a-777a-4ccc-88d6-4320bc651b04" />
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
 
-## Contributing
+<img width="1216" height="674" alt="static-pdf-scraper" src="https://github.com/user-attachments/assets/86f76614-ab2c-463d-b005-0357f1495b1d" /><img width="685" height="702" alt="web-scraper-from-static-websites" src="https://github.com/user-attachments/assets/e7be1fd5-050b-492c-9982-51b2862a6c2c" />
+<img width="1578" height="760" alt="webscraper-leadharvester" src="https://github.com/user-attachments/assets/42bd2a6f-b475-4e60-a675-e52ea1df5a98" />
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
----
 
 ## Updates & Changelog — 5 October 2026
 
