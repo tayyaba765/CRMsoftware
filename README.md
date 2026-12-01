@@ -58,6 +58,7 @@ Task Description: Guzzle HTTP client that downloads PDF from the internet. Using
 <img width="1216" height="674" alt="static-pdf-scraper" src="https://github.com/user-attachments/assets/86f76614-ab2c-463d-b005-0357f1495b1d" /><img width="685" height="702" alt="web-scraper-from-static-websites" src="https://github.com/user-attachments/assets/e7be1fd5-050b-492c-9982-51b2862a6c2c" />
 <img width="1578" height="760" alt="webscraper-leadharvester" src="https://github.com/user-attachments/assets/42bd2a6f-b475-4e60-a675-e52ea1df5a98" />
 
+<img width="1213" height="699" alt="Webscraping-records" src="https://github.com/user-attachments/assets/56f58f14-74fc-44d9-95f2-7dde1cd703d3" />
 
 
 ## Updates & Changelog — 5 October 2026
